@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "__MSG_appName__",
   "description": "__MSG_appDesc__",
-  "version": "0.3.18",
+  "version": "0.3.19",
   "default_locale": "ja",
   "permissions": ["sidePanel", "scripting", "storage", "tabs", "power", "bookmarks"],
   "host_permissions": ["<all_urls>"],
@@ -35,12 +35,14 @@
     "default_title": "__MSG_appName__",
     "default_icon": {
       "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
       "48": "icons/icon48.png",
       "128": "icons/icon128.png"
     }
   },
   "icons": {
     "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
   },
