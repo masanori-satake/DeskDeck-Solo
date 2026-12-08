@@ -4,7 +4,7 @@
     "description": "Application name"
   },
   "appDesc": {
-    "message": "Virtual physical deck controller optimized for Chromebook tablet touch controls",
+    "message": "Virtual physical deck controller optimized for Chromebook tablet touch controls. Fully local.",
     "description": "Application description"
   },
   "deckSelectLabel": {

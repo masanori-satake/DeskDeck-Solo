@@ -1,11 +1,8 @@
 # DeskDeck-Solo
 
-[![Release](https://img.shields.io/github/v/release/masanori-satake/DeskDeck-Solo?color=blue)](https://github.com/masanori-satake/DeskDeck-Solo/releases)
-[![CI](https://img.shields.io/github/actions/workflow/status/masanori-satake/DeskDeck-Solo/code-quality.yml?branch=main&label=CI)](https://github.com/masanori-satake/DeskDeck-Solo/actions/workflows/code-quality.yml)
-[![Security OSV-Scanner](https://img.shields.io/github/actions/workflow/status/masanori-satake/DeskDeck-Solo/security-scan.yml?branch=main&label=OSV-Scanner)](https://github.com/masanori-satake/DeskDeck-Solo/actions/workflows/security-scan.yml)
-[![Local-Only](https://img.shields.io/badge/Policy-Local--Only-success)](PRIVACY.md)
-[![Vanilla JS](https://img.shields.io/badge/Code-Vanilla%20JS-blue)](AGENTS.md)
-[![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![version](https://img.shields.io/badge/version-0.3.20-blue)](projects/app/manifest.json)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Privacy: 100% Local](https://img.shields.io/badge/Privacy-100%25%20Local-brightgreen)](PRIVACY.md)
 
 Chromebookのタブレットモード向けChrome拡張機能「**DeskDeck-Solo**」 — Chromeサイドパネル上に再現する、大型タッチ操作対応の仮想外付けハードウェアデッキ。
 
