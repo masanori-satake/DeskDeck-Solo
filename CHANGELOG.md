@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.3.23] - 2026-12-08
+
+### English
+
+- Reworked the README into the series-standard bilingual form: badges and a language switcher at the top (still no store badge, as DeskDeck-Solo is not yet published), then the full English text followed by the full Japanese text with the same sections. The English text is new; the Japanese text was revised to match. Descriptions of the five preset decks were checked against the implementation and corrected where they had drifted (for example, the Meeting Deck's guarded camera flip switch and the Reader Deck's brightness and reader-view controls), and the claim of JSON backup/restore, which is not implemented, was removed. No functional change.
+
+### 日本語
+
+- README をシリーズ標準の二言語形式に整えた。冒頭にバッヂと言語切替を置き（未公開のためストアバッヂは無しのまま）、英語全文のあとに同じ節構成の日本語全文を続ける形にした。英語側は新規追加で、日本語側もそれに合わせて推敲した。5種類のプリセットデッキの説明は実装と照合し、ずれていた箇所（Meeting Deck の保護カバー付きカメラ用フリップスイッチ、Reader Deck の明るさ調整とリーダービューなど）を直した。また、未実装の JSON バックアップ・復元の記述は削除した。機能の変更はない。
+
 ## [0.3.22] - 2026-12-08
 
 ### English
