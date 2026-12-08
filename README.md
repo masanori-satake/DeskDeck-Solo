@@ -1,12 +1,14 @@
 # DeskDeck-Solo
 
-[![version](https://img.shields.io/badge/version-0.3.21-blue)](projects/app/manifest.json)
+[![version](https://img.shields.io/badge/version-0.3.22-blue)](projects/app/manifest.json)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Privacy: 100% Local](https://img.shields.io/badge/Privacy-100%25%20Local-brightgreen)](PRIVACY.md)
 
 Chromebookのタブレットモード向けChrome拡張機能「**DeskDeck-Solo**」 — Chromeサイドパネル上に再現する、大型タッチ操作対応の仮想外付けハードウェアデッキ。
 
 ---
+
+ストア掲載文の正本: [store-listing/](store-listing/README.md)（Chrome / Edge）
 
 ## 💡 プロジェクト概要
 
