@@ -29,8 +29,10 @@ DeskDeck-Solo は、プライバシーとローカルセキュリティを最優
   デッキ設定、ノブの数値、トグル状態などをローカルに保存するために使用します。
 - **`tabs`**: Used to interact with active tabs for media playback control, tab switching, and reading mode adjustments.
   アクティブなタブでのメディア再生操作、タブ切り替え、閲覧モード調整などのために使用します。
-- **`audio`**: Used for local audio feedback or sound level controls.
-  ローカルでの効果音フィードバックや音量制御のために使用します。
+- **`scripting`** and host permission **`<all_urls>`**: Used to apply deck operations (media playback, scrolling, reading-mode adjustments) to the page currently displayed, whatever site it is on. Page content is never collected or transmitted.
+  表示中の任意のページに対してメディア再生・スクロール・閲覧モード等のデッキ操作を適用するために使用します。ページ内容の収集・送信は行いません。
+- **`bookmarks`**: Used to bookmark the current page from the deck.
+  デッキ操作で現在のページをブックマークに登録するために使用します。
 - **`power`**: Used optionally to prevent screen sleep/dimming during active tablet deck usage.
   タブレットデッキ操作中の画面スリープ防止のために使用します。
 

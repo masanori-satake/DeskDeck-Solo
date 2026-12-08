@@ -37,15 +37,15 @@ Virtual physical deck controller optimized for Chromebook tablet touch controls.
 DeskDeck-Solo は、Chromebook をキーボードから切り離してタブレットモードで使うときのための Chrome 拡張機能です。Chrome サイドパネル内に、物理コントローラーのような大型ノブ、トグルスイッチ、マルチパッドを備えた仮想外付けハードウェアデッキを表示し、小さな操作 UI の誤タップを減らします。
 
 5 種類のプリセットデッキ:
-・Media Deck: 動画・音楽再生の音量ダイヤル調整、再生/一時停止、トラック移動、消音
-・Meeting Deck: Google Meet / Microsoft Teams のマイク・カメラ切り替え、二段階保護カバー付き離脱スイッチ
-・Reader Deck: ズーム調整、フォントサイズ切替、ダークモードトグル、スクロール制御
-・Audio Deck: チャンネル別ボリュームフェーダー、マスターイコライザ、音声フィードバック
+・Media Deck: 動画・音楽再生の音量ダイヤル調整、再生/一時停止、消音（トラック移動は YouTube で対応）
+・Meeting Deck: Google Meet / Microsoft Teams のマイク・カメラ切り替え
+・Reader Deck: ズーム調整などの閲覧操作
+・Audio Deck: 音量・消音操作と音声フィードバック
 ・Standard Deck: マルチタブ切り替え、新規タブ作成、タブ閉じ、クイックアクション
 
 プライバシー:
 ・完全ローカル動作。外部サーバーへのネットワーク通信、アクセス解析、トラッキング、広告トラッカーはありません。
-・デッキ設定や割り当てはブラウザ内 chrome.storage.local に保持され、ローカル JSON ファイルで出力・復元できます。
+・デッキ設定や割り当てはブラウザ内 chrome.storage.local に保持されます。
 ```
 
 ### English
@@ -54,15 +54,15 @@ DeskDeck-Solo は、Chromebook をキーボードから切り離してタブレ�
 DeskDeck-Solo is a Chrome extension for using a Chromebook detached from its keyboard in tablet mode. It shows a virtual external hardware deck in the Chrome side panel, with large knobs, toggle switches, and multi-pads like a physical controller, reducing mis-taps on small web UI controls.
 
 Five preset decks:
-- Media Deck: volume dial, play/pause, track skip, and mute for video and music
-- Meeting Deck: microphone and camera toggles for Google Meet / Microsoft Teams, with a two-step guarded leave switch
-- Reader Deck: zoom, font size, dark mode toggle, and scroll control
-- Audio Deck: per-channel volume faders, master equalizer, and audio feedback
+- Media Deck: volume dial, play/pause, and mute for video and music (track skip on YouTube)
+- Meeting Deck: microphone and camera toggles for Google Meet / Microsoft Teams
+- Reader Deck: zoom and other reading controls
+- Audio Deck: volume and mute controls with audio feedback
 - Standard Deck: multi-tab switching, new tab, close tab, and quick actions
 
 Privacy:
 - Fully local. No network communication with external servers, no analytics, no tracking, and no ad trackers.
-- Deck settings and assignments are kept in chrome.storage.local in your browser and can be exported and restored as a local JSON file.
+- Deck settings and assignments are kept in chrome.storage.local in your browser.
 ```
 
 ## プライバシー関連の申告メモ
