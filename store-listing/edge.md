@@ -8,7 +8,7 @@
 - ストア: Microsoft Edge Add-ons
 - Edge 製品 ID（Partner Center）: 未登録（未公開）
 - カテゴリ: Productivity（仕事効率化）（ストア側の現行値と未照合。提出時に照合する）
-- プライバシーポリシー: リポジトリ内の `PRIVACY.md`（ストア提出時に公開 URL を確定する）
+- プライバシーポリシー: 公開URL `https://masanori-satake.github.io/DeskDeck-Solo/privacy.html`（原稿はリポジトリ内 `projects/web/privacy.html`。ストア提出時にこのURLを登録する）
 
 ## 名前
 
@@ -76,7 +76,7 @@ Microsoft Edge Add-ons（Partner Center）のプライバシー関連入力（�
 - リモートコード: 使用しない（同梱コードのみで動作）。
 - 権限の理由: `sidePanel` はサイドパネルにデッキを表示するため。`storage` はデッキ設定等をローカル保存するため。`tabs` はタブ切り替え・新規作成・閉じる操作、ズーム、背景タブの消音のため。`scripting` とホスト権限 `<all_urls>` は、表示中の任意のページに対してメディア再生・スクロール・閲覧モード等のデッキ操作を適用するため（対象サイトを限定できない性質の機能であり、ページ内容の収集・送信は行わない）。`power` はデッキ使用中の画面スリープ防止のため。`bookmarks` は現在のページをブックマークに登録する操作のため。
 - コンテンツスクリプト: 全 URL 向けの汎用操作用に加え、Google Meet / Microsoft Teams / YouTube 向けの専用操作用スクリプトを同梱する。いずれもローカル操作のみで、データ送信は行わない。
-- プライバシーポリシー URL: リポジトリ内の `PRIVACY.md`（ストア提出時に公開 URL を確定する）
+- プライバシーポリシー URL: 公開URL `https://masanori-satake.github.io/DeskDeck-Solo/privacy.html`（原稿はリポジトリ内 `projects/web/privacy.html`。ストア提出時にこのURLを登録する）
 
 ## 提出時チェック
 
