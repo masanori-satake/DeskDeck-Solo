@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.3.24] - 2026-12-20
+
+### English
+
+- Added a standalone privacy policy page (`projects/web/privacy.html`, English and Japanese, last updated 2026-12-20) in the series-standard form, pointed the README privacy badge at the published URL, and fixed the landing page privacy link, which pointed at the site root (`/privacy.html`) instead of the project page. `PRIVACY.md` and the root `privacy.html` were brought in line with the same text. The policy states the actual behaviour verified against the code: only the deck configuration is stored, in `chrome.storage.local`; meeting links are not stored (the Meeting Deck operates the Teams/Meet page controls in place); the bookmark action saves the active tab title and URL into the browser's own bookmarks at your request; and there are no external requests (100% Local). No functional change.
+
+### 日本語
+
+- シリーズ標準の型で、独立したプライバシーポリシーページ（`projects/web/privacy.html`、日英併記、最終更新日2026-12-20）を新設し、READMEのプライバシーバッヂを公開URLへ向けました。ランディングページのプライバシーリンクがサイトルート（`/privacy.html`）を指していたのも、プロジェクト内ページへの相対リンクに直しています。`PRIVACY.md` とルートの `privacy.html` も同じ内容に揃えました。内容は実コードで裏を取った実態どおりで、保存するのは `chrome.storage.local` のデッキ設定だけ、会議リンクは保存しない（Meeting DeckはTeams/Meetページの操作部品をその場で操作する）、ブックマーク操作では表示中タブのタイトルとURLが利用者の操作でブラウザ自身のブックマークに保存される、外部通信はない（100% Local）ことを明記しています。機能の変更はありません。
+
 ## [0.3.23] - 2026-12-08
 
 ### English

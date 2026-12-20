@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy / プライバシーポリシー - DeskDeck-Solo</title>
+    <style>
+      :root { color-scheme: light dark; }
+      body {
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        margin: 0; line-height: 1.7;
+        background: #ffffff; color: #1a1c1e;
+      }
+      header {
+        background: #0d8f9f; color: #ffffff;
+        padding: 1rem 1.5rem; font-weight: bold;
+      }
+      header a { color: #ffffff; text-decoration: none; }
+      main { max-width: 800px; margin: 0 auto; padding: 1.5rem; }
+      h1 { color: #0d8f9f; border-bottom: 2px solid #0d8f9f; padding-bottom: 0.4rem; }
+      h2 { margin-top: 2rem; }
+      code { background: rgba(13, 143, 159, 0.12); padding: 0.1em 0.35em; border-radius: 4px; }
+      footer { text-align: center; padding: 2rem 1rem; opacity: 0.75; }
+      @media (prefers-color-scheme: dark) {
+        body { background: #14181a; color: #e6e9ea; }
+        h1 { color: #4fc3cf; border-bottom-color: #4fc3cf; }
+        a { color: #4fc3cf; }
+      }
+    </style>
+  </head>
+  <body>
+    <header><a href="index.html">DeskDeck-Solo</a></header>
+    <main>
+      <h1>Privacy Policy / プライバシーポリシー</h1>
+      <p>
+        Target extension / 対象拡張機能: DeskDeck-Solo<br />
+        Last updated / 最終更新日: 2026-12-20<br />
+        Developer / 開発者: masanori-satake
+      </p>
+      <p><strong>100% Local / 完全ローカル</strong></p>
+
+      <h2>English</h2>
+
+      <h3>1. Basic policy</h3>
+      <p>
+        The developer does not collect any user data. DeskDeck-Solo contains no
+        telemetry, analytics, advertising, or tracking, and it makes no
+        external network requests. It has no server of its own and no sync
+        feature.
+      </p>
+
+      <h3>2. Data handled and where it is stored</h3>
+      <p>
+        The only data stored by the extension is your deck configuration: the
+        active deck, slot states and slot-to-action mappings, settings such as
+        sound effects and haptic feedback, and the keep-awake state. These are
+        saved in <code>chrome.storage.local</code> on your device.
+      </p>
+      <p>
+        Meeting links are not stored. The Meeting Deck operates the controls
+        of the Microsoft Teams or Google Meet page you already have open
+        (microphone, camera, leaving the call) in place; it does not save
+        meeting URLs, titles, participants, or call content. Likewise, page
+        content is never collected or stored: content scripts only look at
+        what they need to carry out a deck operation you triggered, such as
+        the media elements on the page or the meeting control buttons.
+      </p>
+      <p>
+        One exception is the bookmark action: when you use it, the title and
+        URL of the active tab are saved as a bookmark in your browser's own
+        bookmark storage, at your request. That bookmark is managed by the
+        browser, not by this extension.
+      </p>
+
+      <h3>3. External transmission</h3>
+      <p>
+        None. Nothing is sent to the developer or to any external server.
+        Operations such as media playback, scrolling, zoom, and meeting
+        controls are applied to the page already open in your browser.
+      </p>
+
+      <h3>4. Permissions and their purposes</h3>
+      <ul>
+        <li><code>sidePanel</code>: to show the virtual hardware deck in Chrome's side panel.</li>
+        <li><code>storage</code>: to save the deck configuration described above in <code>chrome.storage.local</code>.</li>
+        <li><code>tabs</code>: to work with the active tab (zoom, switching, muting background tabs, closing a tab) and to read its title and URL when you use the bookmark action.</li>
+        <li><code>scripting</code> and host permission <code>&lt;all_urls&gt;</code>, with content scripts for all pages plus specific ones for Microsoft Teams, Google Meet, and YouTube: to apply the deck operation you triggered (media playback, scrolling, reading-mode adjustments, meeting controls) to the page currently displayed, whatever site it is on. Page content is never collected, stored, or transmitted.</li>
+        <li><code>bookmarks</code>: to bookmark the current page when you use the bookmark action.</li>
+        <li><code>power</code>: to optionally prevent the screen from sleeping while you use the deck in tablet mode.</li>
+      </ul>
+
+      <h3>5. Retention and deletion</h3>
+      <p>
+        The deck configuration remains in <code>chrome.storage.local</code>
+        until you uninstall the extension or clear the browser's extension
+        data, at which point it is deleted. Bookmarks you created with the
+        bookmark action remain in the browser until you delete them there.
+        There is no sync, so nothing is retained elsewhere.
+      </p>
+
+      <h3>6. Disclosure to third parties</h3>
+      <p>
+        None. No data is provided to third parties, because no data leaves your
+        browser.
+      </p>
+
+      <h3>7. Changes to this policy</h3>
+      <p>
+        If this policy changes, the updated text will be published on this page
+        with a new last-updated date.
+      </p>
+
+      <h3>8. Contact</h3>
+      <p>
+        Questions about privacy are welcome via
+        <a href="https://github.com/masanori-satake/DeskDeck-Solo/issues">GitHub Issues</a>.
+      </p>
+
+      <h2>日本語</h2>
+
+      <h3>1. 基本方針</h3>
+      <p>
+        開発者はユーザーデータを一切収集しません。DeskDeck-Solo には
+        テレメトリ、アクセス解析、広告、追跡の仕組みはなく、外部への
+        ネットワーク通信も行いません。開発者のサーバーも同期機能も
+        ありません。
+      </p>
+
+      <h3>2. 扱うデータと保存場所</h3>
+      <p>
+        拡張機能が保存するのはデッキ設定だけです。使用中のデッキ、
+        スロットの状態とスロットへの操作の割り当て、効果音や触覚
+        フィードバックなどの設定、画面スリープ防止の状態を、お使いの
+        端末内の <code>chrome.storage.local</code> に保存します。
+      </p>
+      <p>
+        会議リンクは保存しません。Meeting Deck は、すでに開いている
+        Microsoft Teams や Google Meet のページの操作部品（マイク、
+        カメラ、退出）をその場で操作するだけで、会議の URL、タイトル、
+        参加者、通話内容を保存することはありません。ページ内容も収集・
+        保存しません。コンテンツスクリプトが見るのは、利用者が実行した
+        デッキ操作に必要なもの（ページ内のメディア要素や会議の操作
+        ボタンなど）だけです。
+      </p>
+      <p>
+        例外はブックマーク操作です。これを使うと、表示中タブのタイトルと
+        URL が、利用者の操作によりブラウザ自身のブックマークに保存
+        されます。そのブックマークは本拡張機能ではなくブラウザが管理
+        します。
+      </p>
+
+      <h3>3. 外部送信</h3>
+      <p>
+        ありません。開発者や外部サーバーへ何も送信しません。メディア
+        再生、スクロール、ズーム、会議操作などは、ブラウザで開いて
+        いるページに対して適用されます。
+      </p>
+
+      <h3>4. 権限の利用目的</h3>
+      <ul>
+        <li><code>sidePanel</code>: Chrome のサイドパネルに仮想ハードウェアデッキを表示するため。</li>
+        <li><code>storage</code>: 上記のデッキ設定を <code>chrome.storage.local</code> に保存するため。</li>
+        <li><code>tabs</code>: 表示中タブの操作（ズーム、切り替え、背景タブのミュート、タブを閉じる）と、ブックマーク操作時にそのタイトルと URL を読むため。</li>
+        <li><code>scripting</code> とホスト権限 <code>&lt;all_urls&gt;</code>（全ページ向けコンテンツスクリプトに加え、Microsoft Teams、Google Meet、YouTube 向けの専用スクリプト）: 利用者が実行したデッキ操作（メディア再生、スクロール、閲覧モード調整、会議操作）を、表示中のページがどのサイトであっても適用するため。ページ内容の収集・保存・送信は行いません。</li>
+        <li><code>bookmarks</code>: ブックマーク操作で現在のページをブックマークに登録するため。</li>
+        <li><code>power</code>: タブレットモードでのデッキ操作中に、任意で画面スリープを防止するため。</li>
+      </ul>
+
+      <h3>5. 保持と削除</h3>
+      <p>
+        デッキ設定は、拡張機能をアンインストールするか、ブラウザの
+        拡張機能データを削除するまで <code>chrome.storage.local</code> に
+        残り、その時点で削除されます。ブックマーク操作で作った
+        ブックマークは、ブラウザ側で削除するまで残ります。同期はない
+        ため、他の場所に残るデータはありません。
+      </p>
+
+      <h3>6. 第三者提供</h3>
+      <p>
+        ありません。データがブラウザの外に出ることがないため、第三者に
+        提供されることもありません。
+      </p>
+
+      <h3>7. ポリシーの変更</h3>
+      <p>
+        本ポリシーを変更する場合は、最終更新日を改めて本ページに
+        掲載します。
+      </p>
+
+      <h3>8. 問い合わせ</h3>
+      <p>
+        プライバシーに関するご質問は
+        <a href="https://github.com/masanori-satake/DeskDeck-Solo/issues">GitHub Issues</a>
+        へお願いします。
+      </p>
+    </main>
+    <footer>&copy; 2026 masanori-satake</footer>
+  </body>
+</html>
