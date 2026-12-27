@@ -33,7 +33,7 @@
 
 ワークフローの名称 (`name`) および各ステップの名称 (`- name:`) は、GitHub UI 上で直感的に理解できるように **日本語 (English)** 形式で併記します。
 
-### 例:
+### 例
 
 ```yaml
 name: 'コード品質検証 (Code Quality)'
@@ -80,7 +80,7 @@ YAML 内の `run: |` に長文のシェルスクリプトや JavaScript を直�
 
 各ジョブおよび主要スクリプトでは、実行結果を GitHub Actions の Top ページ (Job Summary) に可視化してください。
 
-### 出力フォーマット例:
+### 出力フォーマット例
 
 ```markdown
 ### 📋 マニフェスト・ロケール検証結果 (Manifest & Locales Validation)
@@ -120,7 +120,7 @@ concurrency:
 
 他のリポジトリで本規約を AI エージェントに適用・構築させる場合は、以下のプロンプトテンプレートを渡してください。
 
-### AI 向けインストラクションプロンプト例:
+### AI 向けインストラクションプロンプト例
 
 > 「`docs/workflow-guidelines.md` を参照し、本リポジトリの GitHub Actions ワークフローを標準ガイドラインに完全準拠させてください。
 >
