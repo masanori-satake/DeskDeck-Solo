@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.3.25] - 2026-12-27
+
+### English
+
+- Reworded the detailed descriptions in the canonical store listing copy (`store-listing/chrome.md` and `store-listing/edge.md`, Japanese and English) so the supported services are each stated in their own sentence as part of the feature description, instead of appearing as a slash-separated list: track skip support on YouTube is now its own sentence under the Media Deck, and Google Meet and Microsoft Teams support is its own sentence under the Meeting Deck. DeskDeck-Solo is not yet published on either store, so this canonical copy will be used as-is at first submission; no dashboard change is needed now. No functional change.
+
+### 日本語
+
+- ストア掲載文の正本（`store-listing/chrome.md` と `store-listing/edge.md`、日英）の詳細説明を書き換え、対応サービス名がスラッシュ区切りの列挙に見えないよう、機能説明の中でそれぞれ別々の文で述べる形にしました。YouTube でのトラック移動対応は Media Deck の中で独立した文にし、Google Meet と Microsoft Teams への対応は Meeting Deck の中で独立した文にしています。DeskDeck-Solo は両ストアとも未公開のため、この正本を初回提出時にそのまま使います。現時点でダッシュボード側の変更は不要です。機能の変更はありません。
+
 ## [0.3.24] - 2026-12-20
 
 ### English

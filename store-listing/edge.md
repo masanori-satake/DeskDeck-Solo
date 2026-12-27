@@ -37,8 +37,8 @@ Virtual physical deck controller optimized for Chromebook tablet touch controls.
 DeskDeck-Solo は、Chromebook をキーボードから切り離してタブレットモードで使うときのための Chrome 拡張機能です。Chrome サイドパネル内に、物理コントローラーのような大型ノブ、トグルスイッチ、マルチパッドを備えた仮想外付けハードウェアデッキを表示し、小さな操作 UI の誤タップを減らします。
 
 5 種類のプリセットデッキ:
-・Media Deck: 動画・音楽再生の音量ダイヤル調整、再生/一時停止、消音（トラック移動は YouTube で対応）
-・Meeting Deck: Google Meet / Microsoft Teams のマイク・カメラ切り替え
+・Media Deck: 動画・音楽再生の音量ダイヤル調整、再生/一時停止、消音。トラック移動は YouTube で対応しています。
+・Meeting Deck: マイク・カメラ切り替え。Google Meet と Microsoft Teams に対応しています。
 ・Reader Deck: ズーム調整などの閲覧操作
 ・Audio Deck: 音量・消音操作と音声フィードバック
 ・Standard Deck: マルチタブ切り替え、新規タブ作成、タブ閉じ、クイックアクション
@@ -54,8 +54,8 @@ DeskDeck-Solo は、Chromebook をキーボードから切り離してタブレ�
 DeskDeck-Solo is a Chrome extension for using a Chromebook detached from its keyboard in tablet mode. It shows a virtual external hardware deck in the Chrome side panel, with large knobs, toggle switches, and multi-pads like a physical controller, reducing mis-taps on small web UI controls.
 
 Five preset decks:
-- Media Deck: volume dial, play/pause, and mute for video and music (track skip on YouTube)
-- Meeting Deck: microphone and camera toggles for Google Meet / Microsoft Teams
+- Media Deck: volume dial, play/pause, and mute for video and music. Track skip is supported on YouTube.
+- Meeting Deck: microphone and camera toggles. Supports Google Meet and Microsoft Teams.
 - Reader Deck: zoom and other reading controls
 - Audio Deck: volume and mute controls with audio feedback
 - Standard Deck: multi-tab switching, new tab, close tab, and quick actions
