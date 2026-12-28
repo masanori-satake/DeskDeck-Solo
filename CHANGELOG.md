@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.3.26] - 2026-12-28
+
+### English
+
+- Added unit tests for `calculateDimmerOpacity` in `projects/app/src/lib/system.js` (`tests/system.test.js`), covering brightness percentages and decimals, `isBrightnessValue=false` opacity percentages and decimals, non-numeric inputs, and the `[0.0, 0.8]` clamping range. No production code changes.
+
+### 日本語
+
+- `projects/app/src/lib/system.js` の `calculateDimmerOpacity` に対する単体テスト（`tests/system.test.js`）を追加しました。明るさの百分率・小数、`isBrightnessValue=false` 時の不透明度の百分率・小数、数値でない入力値、および結果が常に `0.0`〜`0.8` の範囲に収まることを確認しています。本体コードの変更はありません。
+
 ## [0.3.25] - 2026-12-27
 
 ### English
